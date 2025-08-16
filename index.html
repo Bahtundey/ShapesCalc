@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</head>
+<body >
+    <div class="container col-8 jkk shadow-lg text-center rounded-4 p-3">
+        <h1 class="text-center text-warning"><b>COMMON SHAPES AND THEIR AREA CALCULATIONS  </b></h1>
+        <span>(Big D 🇳🇬✌🏿)</span>
+    <!-- Circle -->
+    <h2 class="text-start text-warning">1. Area of a Circle</h2>
+    <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="Radius of a Circle" id="circleInput">
+    <button class="text-center p-2 rounded-4 border border-none jk ma mm" onclick="calculateCircleArea()"><b>Calculate Area</b></button><br><br>
+    <p class="text-white" id="circleDisplay">= Answer!!!</p>
+
+    <!-- Triangle -->
+     <h2 class="text-start text-warning">2. Area of Triangle</h2>
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="Half" id="halfInput">
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="Base" id="baseInput">
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="Height" id="heightInput">
+     <button class="text-center p-2 rounded-4 border border-none jk  ma mm " onclick="calculateTriangleArea()"><b>Calculate Area</b></button><br><br>
+     <p class="text-white" id="triDisplay">= Answer!!!</p>
+      
+     <!-- Square -->
+     <h2 class="text-start text-warning">3. Area of Square</h2>
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="Area of Square" id="areaInput">
+     <button class="text-center p-2 rounded-4 border border-none jk ma mm " onclick="calculateSquareArea()"><b>Calculate Area</b></button><br><br>
+     <p class="text-white" id="squareDisplay">= Answer!!!</p>
+
+     <!-- Quadrilateral  -->
+     <h2 class="text-start text-warning">4. Area of Quadrilateral</h2>
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="length" id="lengthInput">
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="width" id="widthInput">
+     <button class="text-center p-2 rounded-4 border border-none jk  ma mm " onclick="calculateQuadrilateralArea()"><b>Calculate Area</b></button><br><br>
+     <p class="text-white" id="quadDisplay">= Answer!!!</p>
+
+
+     <!-- Rhombus  -->
+     <h2 class="text-start text-warning">5. Area of Rhombus</h2>
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="diagonal one" id="diagonalOneInput">
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="diagonal two" id="diagonalTwoInput">
+     <button class="text-center p-2 rounded-4 border border-none jk ma mm  " onclick="calculateRhombusArea()"><b>Calculate Area</b></button><br><br>
+     <p class="text-white" id="rhombusDisplay">= Answer!!!</p>
+
+
+      <!-- Trapezium -->
+      <h2 class="text-start text-warning">6. Area of Trapezium</h2>
+      <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="a" id="aInput">
+      <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="b" id="bInput">
+      <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="h" id="hInput">
+      <button class="text-center p-2 rounded-4 border border-none jk  ma mm  " onclick="calculateTrapeziumArea()"><b>Calculate Area</b></button><br><br>
+      <p class="text-white" id="trapDisplay">= Answer!!!</p>
+
+
+       <!-- Parallelogram  -->
+     <h2 class="text-start text-warning">7. Area of Parallelogram</h2>
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="base length" id="baseLengthInput">
+     <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="altitude" id="altitudeInput">
+     <button class="text-center p-2 rounded-4 border border-none jk ma mm " onclick="calculateParallelogramArea()"><b>Calculate Area</b></button><br><br>
+     <p class="text-white" id="paraDisplay">= Answer!!!</p>
+
+
+      <!-- Body Mass Index(BMI)  -->
+      <h2 class="text-start text-warning">8. Area of BMI</h2>
+      <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="weight" id="weightInput">
+      <input class="text-center p-2 rounded-4 border border-none mm" type="number" placeholder="perpendicular distance" id="perpendicularDistanceInput">
+      <button class="text-center p-2 rounded-4 border border-none jk ma mm " onclick="calculateBodyMassIndexArea()"><b>Calculate Are</b></button><br><br>
+      <p class="text-white" id="bmiDisplay">= Answer!!!</p>
+
+
+    <script>
+        //  <!-- Circle -->
+        const calculateCircleArea = () => {
+            const pi = 22/7
+            const radius = document.getElementById ('circleInput').value 
+            const answer = (pi * (radius**2)).toFixed(3)
+            console.log(`${answer}cm²`);
+            console.log(circleDisplay.innerHTML);
+            circleDisplay.innerHTML = `<h4 class="text-warning" text-center">${answer}cm²</h3>`
+
+        }
+
+        // <!-- Triangle -->
+        const calculateTriangleArea = () => {
+            const half = document.getElementById('halfInput').value
+            const base = document.getElementById('baseInput').value
+            const height = document.getElementById('halfInput').value
+            const answer = (half*base*height).toFixed(2)
+            console.log(`${answer}cm²`);
+            console.log(triDisplay.innerHTML);
+            triDisplay.innerHTML = `<h4 class="text-warning" text-center">${answer}cm²</h3>`
+            
+        }
+       // <!-- Square -->
+        const calculateSquareArea = () => {
+            const sides = (areaInput.value)
+            const answer = (sides**2)
+            console.log(`${answer}cm²`);
+            console.log(squareDisplay.innerHTML);
+            squareDisplay.innerHTML = `<h4 class="text-warning" text-center">${answer}cm²</h3>`
+
+
+
+        }
+       // <!-- Quadrilateral -->
+        const calculateQuadrilateralArea = () => {
+            const length = (lengthInput.value)
+            const width = (widthInput.value)
+            const answer = (length * width)
+            console.log(`${answer}cm²`)
+            console.log(quadDisplay.innerHTML)
+            quadDisplay.innerHTML = `<h4 class="text-warning" text-center">${answer}cm²</h3>`
+
+        }
+
+        // <!-- Rhombus -->
+        const calculateRhombusArea = () => {
+            const diagonalOne = (diagonalOneInput.value)
+            const diagonalTwo = (diagonalTwoInput.value)
+            const answer = ((diagonalOne*diagonalTwo)/2)
+            console.log(`${answer}cm²`)
+            console.log(rhombusDisplay.innerHTML)
+            rhombusDisplay.innerHTML = `<h4 class="text-warning" text-center">${answer}cm²</h3>`
+
+        }
+
+        // <!-- Trapezium -->
+        const calculateTrapeziumArea = () => {
+            const a = Number(aInput.value)
+            const b = Number(bInput.value)
+            const h = Number(hInput.value)
+            const answer = ((a+b)*h)/2
+            console.log(`${answer}cm²`)
+            console.log(trapDisplay.innerHTML)
+            trapDisplay.innerHTML = `<h4 class="text-warning" text-center">${answer}cm²</h3>`
+
+        }
+
+        // <!-- Parallelogram -->
+        const calculateParallelogramArea = () => {
+        const baseLength = (baseLengthInput.value)
+        const altitude = (altitudeInput.value) 
+        const answer = (baseLength*altitude) 
+        console.log(`${answer}cm²`)  
+        console.log(paraDisplay.innerHTML)
+        paraDisplay.innerHTML = `<h4 class="text-warning" text-center">${answer}cm²</h3>`
+        }
+
+
+        // <!-- Body Mass Index -->
+        const calculateBodyMassIndexArea = () => {
+            const weight = (weightInput.value)
+            const perpendicularDistance = (perpendicularDistanceInput.value)
+            const answer = (weight/(perpendicularDistance*perpendicularDistance)).toFixed(2)
+            console.log(`${answer}`)
+            console.log(bmiDisplay.innerHTML)
+            bmiDisplay.innerHTML = `<h4 class="text-warning" text-center">${answer}kg/m²</h3>`
+        }
+
+
+
+
+
+    </script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+.jk
+ {
+  background: linear-gradient(to right, #44d5e3, #dc0a0a,  #6d0cd4); 
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+.jk:hover {
+  background: linear-gradient(to right, #feb47b, #5fccff) #ac5fff;
+  color: black;
+  transition: all 0.3s ease-in-out;
+}
+
+.jkk
+ {
+  background-image: radial-gradient(circle, #e13020, #5e8117, #0b30aa) ;
+
+}
+.ma{
+  margin-left: 5%;
+}
+
+@media (max-width: 500px) {
+  .ma{
+    margin-left: none;
+  }
+  .mm{
+    margin-top: 5%;
+  }
+}
